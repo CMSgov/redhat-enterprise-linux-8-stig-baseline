@@ -263,8 +263,8 @@ inputs:
   #SV-230346
   - name: maxlogins_limit
     desc: Amount of max logins allowed
-    type: String
-    value: '10'
+    type: Numeric
+    value: 10
 
   - name: log_directory
     desc: Documented tally log directory
